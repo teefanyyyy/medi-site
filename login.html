@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in · MediTube</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/login.css">
+</head>
+<body>
+    <main class="login-card">
+        <div class="login-brand">◉ MediTube</div>
+
+        <h1 id="loginTitle">Welcome back</h1>
+        <p id="loginSubtitle">Sign in to manage medication care.</p>
+
+        <p class="login-error" id="loginMessage" hidden></p>
+
+        
+        <form id="loginForm">
+            <label for="loginEmail">Email address</label>
+            <input type="email" id="loginEmail" name="email" autocomplete="username" required>
+
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" name="password" autocomplete="current-password" required>
+
+            <button class="btn btn-primary" type="submit">Sign in securely</button>
+        </form>
+
+        
+        <form id="registerForm" hidden>
+            <label for="registerName">Full name</label>
+            <input type="text" id="registerName" name="full_name" autocomplete="name" maxlength="100" required>
+
+            <label for="registerEmail">Email address</label>
+            <input type="email" id="registerEmail" name="email" autocomplete="username" maxlength="190" required>
+
+            <label for="registerPassword">Password</label>
+            <input type="password" id="registerPassword" name="password" autocomplete="new-password" minlength="8" required>
+
+            <label for="registerConfirm">Confirm password</label>
+            <input type="password" id="registerConfirm" name="password_confirm" autocomplete="new-password" minlength="8" required>
+
+            <button class="btn btn-primary" type="submit">Create account</button>
+        </form>
+
+        <p class="login-switch" id="loginSwitch">
+            New here? <a href="?mode=register" id="switchToRegister">Create an account</a>
+        </p>
+        <p class="login-switch" id="registerSwitch" hidden>
+            Already have an account? <a href="login.html" id="switchToLogin">Sign in</a>
+        </p>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/config.js"></script>
+    <script src="assets/auth.js"></script>
+    <script src="assets/login.js"></script>
+</body>
+</html>
